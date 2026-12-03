@@ -42,6 +42,7 @@ Example: `This PR closes the issue; merge all others first: backend PR ArunskiOr
 ## Standards checklist
 - [ ] PR title matches `#<story-number>: <description>`
 - [ ] Tests use Given / When / Then structure
+- [ ] Tests share one standard setup per unit under test, use named real-life example constants, and are grouped by unit, then scenario
 - [ ] Any new app-to-app interface has an OpenAPI contract
 - [ ] If this PR changes deployment: the current project's deployment plan is updated to reflect it (otherwise N/A)
 - [ ] Acceptance criteria met by this specific PR
@@ -50,4 +51,4 @@ Example: `This PR closes the issue; merge all others first: backend PR ArunskiOr
 
 ---
 
-*PR template v1.6 — the canonical PR summary checklist. The detailed rules behind each item are canonical in [`dev-standards.md`](https://github.com/ArunskiOrg/org-standards/blob/main/docs/standards/dev-standards.md) (ArunskiOrg/org-standards).*
+*PR template v1.7 — the canonical PR summary checklist. The detailed rules behind each item are canonical in [`dev-standards.md`](https://github.com/ArunskiOrg/org-standards/blob/main/docs/standards/dev-standards.md) (ArunskiOrg/org-standards).*
